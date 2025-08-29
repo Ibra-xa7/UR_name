@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UR_NAME — Anime Edits</title>
+  <meta name="description" content="UR_NAME • Anime edits & AMVs. Daily hype moments. Follow on Instagram, TikTok, YouTube & Facebook."/>
+  <meta property="og:title" content="UR_NAME — Anime Edits"/>
+  <meta property="og:description" content="Anime edits & AMVs. Daily hype moments."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:image" content="banner.jpg"/>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#f0f9ff',
+              100: '#e0f2fe',
+              200: '#bae6fd',
+              300: '#7dd3fc',
+              400: '#38bdf8',
+              500: '#0ea5e9',
+              600: '#0284c7',
+              700: '#0369a1',
+              800: '#075985',
+              900: '#0c4a6e'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <!-- Lucide Icons -->
+  <script defer src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    /* Animation */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.7s ease;
+    }
+    .fade-up.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body id="body" class="bg-white text-slate-900 dark:bg-slate-900 dark:text-slate-100 min-h-screen transition-colors duration-500">
+  <!-- HERO -->
+  <header class="relative w-full h-72 sm:h-80 md:h-[22rem]">
+    <img src="/banner.png" alt="Banner" class="absolute inset-0 w-full h-full object-cover" />
+    <div class="absolute inset-0 bg-gradient-to-t from-brand-700/70 via-brand-700/30 to-transparent"></div>
+
+    <div class="absolute inset-x-0 bottom-0 translate-y-1/2 flex justify-center">
+      <img src="/profile pro.jpg" alt="Profile" class="w-28 h-28 sm:w-32 sm:h-32 rounded-full ring-4 ring-white dark:ring-slate-800 shadow-xl object-cover"/>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="max-w-4xl mx-auto px-5 pt-20 pb-16">
+    <!-- Title + Toggles -->
+    <div class="flex flex-col items-center text-center gap-3 fade-up">
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">UR_NAME</h1>
+      <p id="bio" class="text-slate-600 dark:text-slate-300 max-w-2xl">
+        Anime Edits & AMVs 🔥 Enter the anime realm with daily hype moments!
+      </p>
+
+      <div class="flex items-center gap-3 mt-2">
+        <!-- Language toggle -->
+        <button id="langBtn" class="px-3 py-1.5 rounded-full border border-brand-500 text-brand-700 dark:text-brand-200 dark:border-brand-400 hover:bg-brand-50 dark:hover:bg-slate-800 text-sm font-semibold transition">
+          AR
+        </button>
+        <!-- Dark mode toggle -->
+        <button id="darkBtn" class="px-3 py-1.5 rounded-full border border-brand-500 text-brand-700 dark:text-brand-200 dark:border-brand-400 hover:bg-brand-50 dark:hover:bg-slate-800 text-sm font-semibold transition">
+          🌙
+        </button>
+        <!-- CTA -->
+        <a href="#links" class="px-4 py-1.5 rounded-full bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold shadow transition">
+          Follow My Links
+        </a>
+      </div>
+    </div>
+
+    <!-- About / Stats -->
+    <section class="mt-10 grid sm:grid-cols-2 gap-6">
+      <div class="p-5 rounded-2xl border border-brand-100 bg-white/70 dark:bg-slate-800/70 dark:border-slate-700 backdrop-blur fade-up">
+        <h2 class="text-xl font-bold text-brand-700 dark:text-brand-300 mb-2" id="aboutTitle">About</h2>
+        <p id="aboutText" class="text-slate-700 dark:text-slate-300">
+          I create high-energy anime edits and AMVs. Expect Gojo-level moments, Solo Leveling power-ups, and clean cuts. New content dropping all week.
+        </p>
+      </div>
+      <div class="grid grid-cols-3 gap-4 fade-up">
+        <div class="p-5 rounded-2xl bg-brand-50 dark:bg-slate-800 border border-brand-100 dark:border-slate-700 text-center">
+          <div class="text-2xl font-extrabold text-brand-700 dark:text-brand-300">50K</div>
+          <div class="text-xs text-slate-600 dark:text-slate-400" id="stat2">Target Views</div>
+        </div>
+        <div class="p-5 rounded-2xl bg-brand-50 dark:bg-slate-800 border border-brand-100 dark:border-slate-700 text-center">
+          <div class="text-2xl font-extrabold text-brand-700 dark:text-brand-300">1K</div>
+          <div class="text-xs text-slate-600 dark:text-slate-400" id="stat3">Target Followers</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Links -->
+    <section id="links" class="mt-12 fade-up">
+      <h2 class="text-xl font-bold text-brand-700 dark:text-brand-300 mb-5" id="linksTitle">Find me here</h2>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/ur_name.xa" target="_blank" rel="noopener" class="group p-4 rounded-2xl border border-brand-100 dark:border-slate-700 hover:border-brand-300 bg-white/80 dark:bg-slate-800/80 backdrop-blur shadow-sm flex flex-col items-center gap-2 transition">
+          <i data-lucide="instagram" class="w-6 h-6 text-brand-600 dark:text-brand-300"></i>
+          <div class="text-sm font-semibold">Instagram</div>
+          <div class="text-xs text-slate-500 dark:text-slate-400">@ur_name_xa</div>
+        </a>
+        <!-- TikTok -->
+        <a href="https://www.tiktok.com/@ur_namex" target="_blank" rel="noopener" class="group p-4 rounded-2xl border border-brand-100 dark:border-slate-700 hover:border-brand-300 bg-white/80 dark:bg-slate-800/80 backdrop-blur shadow-sm flex flex-col items-center gap-2 transition">
+          <i data-lucide="music-2" class="w-6 h-6 text-brand-600 dark:text-brand-300"></i>
+          <div class="text-sm font-semibold">TikTok</div>
+          <div class="text-xs text-slate-500 dark:text-slate-400">@UR_namex</div>
+        </a>
+        <!-- YouTube -->
+        <a href="https://www.youtube.com/@UR_name7" target="_blank" rel="noopener" class="group p-4 rounded-2xl border border-brand-100 dark:border-slate-700 hover:border-brand-300 bg-white/80 dark:bg-slate-800/80 backdrop-blur shadow-sm flex flex-col items-center gap-2 transition">
+          <i data-lucide="youtube" class="w-6 h-6 text-brand-600 dark:text-brand-300"></i>
+          <div class="text-sm font-semibold">YouTube</div>
+          <div class="text-xs text-slate-500 dark:text-slate-400">@UR_name</div>
+        </a>
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/@urname.official" target="_blank" rel="noopener" class="group p-4 rounded-2xl border border-brand-100 dark:border-slate-700 hover:border-brand-300 bg-white/80 dark:bg-slate-800/80 backdrop-blur shadow-sm flex flex-col items-center gap-2 transition">
+          <i data-lucide="facebook" class="w-6 h-6 text-brand-600 dark:text-brand-300"></i>
+          <div class="text-sm font-semibold">Facebook</div>
+          <div class="text-xs text-slate-500 dark:text-slate-400">Profile</div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="mt-12 text-center fade-up">
+      <a href="https://www.instagram.com/ur_name.xa" target="_blank" class="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-brand-600 hover:bg-brand-700 text-white font-semibold shadow transition">
+        <i data-lucide="send"></i>
+        <span id="contactCta">DM me on Instagram</span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="border-t border-brand-100/70 dark:border-slate-700 py-6 text-center text-xs text-slate-500 dark:text-slate-400">
+    <span id="footText">© UR_NAME — Anime Realm</span>
+  </footer>
+
+  <script>
+    // Lucide icons render
+    window.addEventListener('load', () => {
+      if (window.lucide) window.lucide.createIcons();
+      // Animate elements
+      document.querySelectorAll('.fade-up').forEach((el, i) => {
+        setTimeout(() => el.classList.add('show'), i * 200);
+      });
+    });
+
+    // Language toggle
+    const translations = {
+      en: { bio: 'Anime Edits & AMVs 🔥 Enter the anime realm with daily hype moments!', aboutTitle: 'About', aboutText: 'I create high-energy anime edits and AMVs. Expect Gojo-level moments, Solo Leveling power-ups, and clean cuts. New content dropping all week.', stat2: 'Target Views', stat3: 'Target Followers', linksTitle: 'Find me here', contactCta: 'DM me on Instagram', footText: '© UR_NAME — Anime Realm', langBtn: 'AR', dir: 'ltr', langAttr: 'en' },
+      ar: { bio: 'تعديلات وأنميات 🔥 ادخل عالم الأنمي مع لقطات يومية مشوّقة!', aboutTitle: 'نبذة', aboutText: 'أصنع تعديلات وأنميشن قوية الإيقاع. توقّع لحظات بقوة جوجو ورفع مستويات مثل Solo Leveling مع مونتاج نظيف. محتوى جديد طوال الأسبوع.', stat2: 'هدف المشاهدات', stat3: 'هدف المتابعين', linksTitle: 'تابعني هنا', contactCta: 'راسلني على إنستغرام', footText: '© UR_NAME — عالم الأنمي', langBtn: 'EN', dir: 'rtl', langAttr: 'ar' }
+    };
+    let currentLang = 'en';
+    const $ = (id) => document.getElementById(id);
+    const applyLang = (langKey) => {
+      const t = translations[langKey];
+      $('bio').textContent = t.bio;
+      $('aboutTitle').textContent = t.aboutTitle;
+      $('aboutText').textContent = t.aboutText;
+      $('stat2').textContent = t.stat2;
+      $('stat3').textContent = t.stat3;
+      $('linksTitle').textContent = t.linksTitle;
+      $('contactCta').textContent = t.contactCta;
+      $('footText').textContent = t.footText;
+      $('langBtn').textContent = t.langBtn;
+      document.documentElement.setAttribute('dir', t.dir);
+      document.documentElement.setAttribute('lang', t.langAttr);
+    };
+    $('langBtn').addEventListener('click', () => {
+      currentLang = currentLang === 'en' ? 'ar' : 'en';
+      applyLang(currentLang);
+    });
+
+    // Dark mode toggle
+    const darkBtn = document.getElementById('darkBtn');
+    darkBtn.addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+      darkBtn.textContent = document.documentElement.classList.contains('dark') ? '☀️' : '🌙';
+    });
+  </script>
+</body>
+</html>
